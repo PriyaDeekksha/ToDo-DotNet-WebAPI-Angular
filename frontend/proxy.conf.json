@@ -1,0 +1,8 @@
+{
+  "/api": {
+    "target": "http://localhost:57083",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

@@ -1,0 +1,12 @@
+<div>
+  <input [(ngModel)]="newTitle" placeholder="New todo" />
+  <button (click)="addTodo()">Add</button>
+
+  <ul>
+    <li *ngFor="let todo of todos">
+      {{ todo.title }}
+      <button (click)="deleteTodo(todo.id)">Delete</button>
+    </li>
+  </ul>
+</div>
+
